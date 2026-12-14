@@ -178,7 +178,6 @@ if __name__ == "__main__":
             # Select sample
             sample = training_dataset.sample(
                 n=test_size,
-                random_state=42
             )
 
             X_sample = sample.reindex(columns=feature_cols)
